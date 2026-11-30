@@ -1,0 +1,15 @@
+{
+  "name": "team-task-board-api",
+  "version": "1.0.0",
+  "description": "Day 7: Docker Compose setup for a Team Task Board API (dependencies, status, activity history) with PostgreSQL.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/taskBoard.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
